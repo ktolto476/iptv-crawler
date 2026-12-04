@@ -64,6 +64,14 @@
     "headers": {}
   },
   {
+    "name": "Arktika 24 (1080p)",
+    "tvg-id": "arktika 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "Arsenal (576p)",
     "tvg-id": "arsenal (576p)",
     "group": "auto",
@@ -72,8 +80,8 @@
     "headers": {}
   },
   {
-    "name": "ART (Russia) (576p)",
-    "tvg-id": "art (russia) (576p)",
+    "name": "ART (576p)",
+    "tvg-id": "art (576p)",
     "group": "auto",
     "type": "direct",
     "source": "http://89.104.114.24:8080/art/index.m3u8",
@@ -125,6 +133,14 @@
     "group": "auto",
     "type": "direct",
     "source": "https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Bashkortostan 24 (1080p)",
+    "tvg-id": "bashkortostan 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
     "headers": {}
   },
   {
@@ -269,14 +285,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Dikij (576p)",
-    "tvg-id": "dikij (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -464,11 +472,27 @@
     "headers": {}
   },
   {
+    "name": "Kavkaz 24 (576p)",
+    "tvg-id": "kavkaz 24 (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "KinoHit (1080p)",
     "tvg-id": "kinohit (1080p)",
     "group": "auto",
     "type": "direct",
     "source": "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Kinoman (576p)",
+    "tvg-id": "kinoman (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://185.121.1.163:8083/Kinoman/index.m3u8",
     "headers": {}
   },
   {
@@ -501,14 +525,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "KN Music TV (1080p)",
-    "tvg-id": "kn music tv (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -701,6 +717,14 @@
     "group": "auto",
     "type": "direct",
     "source": "https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Nizhniy Novgorod 24 (1080p)",
+    "tvg-id": "nizhniy novgorod 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8",
     "headers": {}
   },
   {
@@ -1088,6 +1112,14 @@
     "headers": {}
   },
   {
+    "name": "Samara 24 (1080p)",
+    "tvg-id": "samara 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "Sankt-Peterburg HD (720p)",
     "tvg-id": "sankt-peterburg hd (720p)",
     "group": "auto",
@@ -1104,6 +1136,14 @@
     "headers": {}
   },
   {
+    "name": "Shanson TV SD (576p)",
+    "tvg-id": "shanson tv sd (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://catchup.videoline.ru/shanson/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "Shef (1080p)",
     "tvg-id": "shef (1080p)",
     "group": "auto",
@@ -1117,6 +1157,22 @@
     "group": "auto",
     "type": "direct",
     "source": "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Sibir 24 (1080p)",
+    "tvg-id": "sibir 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Sibir 24 KYA (1080p)",
+    "tvg-id": "sibir 24 kya (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8",
     "headers": {}
   },
   {
@@ -1504,6 +1560,14 @@
     "headers": {}
   },
   {
+    "name": "Ural 24 (1080p)",
+    "tvg-id": "ural 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "V gostyakh u skazki (1080p)",
     "tvg-id": "v gostyakh u skazki (1080p)",
     "group": "auto",
@@ -1533,70 +1597,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "viju TV1000 russkoe (1080p)",
-    "tvg-id": "viju tv1000 russkoe (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "viju+ Sport (1080p)",
-    "tvg-id": "viju+ sport (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Vitrina TV (720p)",
-    "tvg-id": "vitrina tv (720p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "VIVA Russia (1080p)",
-    "tvg-id": "viva russia (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Vkus (576p)",
-    "tvg-id": "vkus (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://178.134.1.158:8081/vkus/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Vmeste-RF (1080p)",
-    "tvg-id": "vmeste-rf (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Volga",
-    "tvg-id": "volga",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Volleyball (1080p)",
-    "tvg-id": "volleyball (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
     "headers": {}
   }
 ]
