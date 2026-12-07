@@ -160,6 +160,14 @@
     "headers": {}
   },
   {
+    "name": "Bollywood HD (1080p)",
+    "tvg-id": "bollywood hd (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://185.121.1.163:8083/Bollywood/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "Bollywood HD Russia (576p)",
     "tvg-id": "bollywood hd russia (576p)",
     "group": "auto",
@@ -285,6 +293,14 @@
     "group": "auto",
     "type": "direct",
     "source": "https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Dikij (576p)",
+    "tvg-id": "dikij (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -525,6 +541,14 @@
     "group": "auto",
     "type": "direct",
     "source": "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Kongress TV (1080p)",
+    "tvg-id": "kongress tv (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-3.otcnet.ru/congresstv/index.m3u8",
     "headers": {}
   },
   {
@@ -1573,30 +1597,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Vesti FM (720p)",
-    "tvg-id": "vesti fm (720p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "viju Nature (1080p)",
-    "tvg-id": "viju nature (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "viju TV1000 action (1080p)",
-    "tvg-id": "viju tv1000 action (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
     "headers": {}
   }
 ]
