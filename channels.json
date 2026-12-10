@@ -40,6 +40,22 @@
     "headers": {}
   },
   {
+    "name": "A1 (576p)",
+    "tvg-id": "a1 (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://58.147.140.106:8000/play/a0ji/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "A2 (576p)",
+    "tvg-id": "a2 (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://58.147.140.106:8000/play/a0jj/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "AIST TV (1080p)",
     "tvg-id": "aist tv (1080p)",
     "group": "auto",
@@ -72,14 +88,6 @@
     "headers": {}
   },
   {
-    "name": "Arsenal (576p)",
-    "tvg-id": "arsenal (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "ART (576p)",
     "tvg-id": "art (576p)",
     "group": "auto",
@@ -109,14 +117,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Auto Plus (1080p)",
-    "tvg-id": "auto plus (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -208,14 +208,6 @@
     "headers": {}
   },
   {
-    "name": "Channel 5 (Russia) (576p)",
-    "tvg-id": "channel 5 (russia) (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_5/index.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Channel 8 (Russia) (576p)",
     "tvg-id": "channel 8 (russia) (576p)",
     "group": "auto",
@@ -240,14 +232,6 @@
     "headers": {}
   },
   {
-    "name": "Cinema (Russia) (1080p)",
-    "tvg-id": "cinema (russia) (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Crimea 24 (576p)",
     "tvg-id": "crimea 24 (576p)",
     "group": "auto",
@@ -264,14 +248,6 @@
     "headers": {}
   },
   {
-    "name": "Da Vinci (1080p)",
-    "tvg-id": "da vinci (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Dagestan (1080p)",
     "tvg-id": "dagestan (1080p)",
     "group": "auto",
@@ -285,54 +261,6 @@
     "group": "auto",
     "type": "direct",
     "source": "http://dancehits80.denvs.ru:8080/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Detskiy (576p)",
-    "tvg-id": "detskiy (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Dikij (576p)",
-    "tvg-id": "dikij (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Dom kino (1080p)",
-    "tvg-id": "dom kino (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Domashniy (576p)",
-    "tvg-id": "domashniy (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_14/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Dorama (1080p)",
-    "tvg-id": "dorama (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Drive (576i)",
-    "tvg-id": "drive (576i)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -360,11 +288,11 @@
     "headers": {}
   },
   {
-    "name": "Euronews Russian (1080p)",
-    "tvg-id": "euronews russian (1080p)",
+    "name": "Euronews Russian (720p)",
+    "tvg-id": "euronews russian (720p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
+    "source": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
     "headers": {}
   },
   {
@@ -392,19 +320,19 @@
     "headers": {}
   },
   {
+    "name": "FON Music (576p)",
+    "tvg-id": "fon music (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://185.121.1.163:8083/THTMusic/index.m3u8",
+    "headers": {}
+  },
+  {
     "name": "FON TV (1080p)",
     "tvg-id": "fon tv (1080p)",
     "group": "auto",
     "type": "direct",
     "source": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Friday! (576p)",
-    "tvg-id": "friday! (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_16/index.m3u8",
     "headers": {}
   },
   {
@@ -421,14 +349,6 @@
     "group": "auto",
     "type": "direct",
     "source": "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Gulli Girl (720p)",
-    "tvg-id": "gulli girl (720p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -456,11 +376,11 @@
     "headers": {}
   },
   {
-    "name": "Indiyskoye Kino (1080p)",
-    "tvg-id": "indiyskoye kino (1080p)",
+    "name": "Indiyskoye Kino (576p)",
+    "tvg-id": "indiyskoye kino (576p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
+    "source": "http://188.113.190.12/329/index.m3u8",
     "headers": {}
   },
   {
@@ -496,14 +416,6 @@
     "headers": {}
   },
   {
-    "name": "KinoHit (1080p)",
-    "tvg-id": "kinohit (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Kinoman (576p)",
     "tvg-id": "kinoman (576p)",
     "group": "auto",
@@ -520,35 +432,11 @@
     "headers": {}
   },
   {
-    "name": "Kinopokaz (1080p)",
-    "tvg-id": "kinopokaz (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Kinosvidanie (1080p)",
-    "tvg-id": "kinosvidanie (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Klukva TV (1080p)",
     "tvg-id": "klukva tv (1080p)",
     "group": "auto",
     "type": "direct",
     "source": "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Kongress TV (1080p)",
-    "tvg-id": "kongress tv (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://live-3.otcnet.ru/congresstv/index.m3u8",
     "headers": {}
   },
   {
@@ -616,14 +504,6 @@
     "headers": {}
   },
   {
-    "name": "Match! Ultra (1080p)",
-    "tvg-id": "match! ultra (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_3/index.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Ministerstvo idey (1080p)",
     "tvg-id": "ministerstvo idey (1080p)",
     "group": "auto",
@@ -636,15 +516,15 @@
     "tvg-id": "mir 24 (1080p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
+    "source": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
     "headers": {}
   },
   {
-    "name": "Mir (1080p)",
-    "tvg-id": "mir (1080p)",
+    "name": "Mir (720p)",
+    "tvg-id": "mir (720p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8",
+    "source": "https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8",
     "headers": {}
   },
   {
@@ -660,7 +540,7 @@
     "tvg-id": "mma-tv.com (1080p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
+    "source": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
     "headers": {}
   },
   {
@@ -688,27 +568,11 @@
     "headers": {}
   },
   {
-    "name": "Muz-TV (1080p)",
-    "tvg-id": "muz-tv (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Muzhskoy HD (1080p)",
     "tvg-id": "muzhskoy hd (1080p)",
     "group": "auto",
     "type": "direct",
     "source": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Muzyka Pervogo (1080p)",
-    "tvg-id": "muzyka pervogo (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -728,11 +592,11 @@
     "headers": {}
   },
   {
-    "name": "Nashe Novoe Kino (1080p)",
-    "tvg-id": "nashe novoe kino (1080p)",
+    "name": "Nashe Novoe Kino (576p)",
+    "tvg-id": "nashe novoe kino (576p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8",
+    "source": "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8",
     "headers": {}
   },
   {
@@ -752,11 +616,11 @@
     "headers": {}
   },
   {
-    "name": "NTV (Russia) (1080p)",
-    "tvg-id": "ntv (russia) (1080p)",
+    "name": "NST (576p)",
+    "tvg-id": "nst (576p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
+    "source": "https://vod.tuva.ru/nst/index.m3u8",
     "headers": {}
   },
   {
@@ -768,19 +632,11 @@
     "headers": {}
   },
   {
-    "name": "Ohotnik i rybolov (576i)",
-    "tvg-id": "ohotnik i rybolov (576i)",
+    "name": "Okhota i rybalka (576p)",
+    "tvg-id": "okhota i rybalka (576p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Okhota i rybalka (1080p)",
-    "tvg-id": "okhota i rybalka (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8",
+    "source": "http://185.121.1.163:8083/OhotaRybalka/index.m3u8",
     "headers": {}
   },
   {
@@ -805,14 +661,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://v4.proofix.ru/0mir/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "OTR (576p)",
-    "tvg-id": "otr (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_9/index.m3u8",
     "headers": {}
   },
   {
@@ -853,14 +701,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Priklyucheniya (576p)",
-    "tvg-id": "priklyucheniya (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -912,51 +752,11 @@
     "headers": {}
   },
   {
-    "name": "RBK-TV (1080p)",
-    "tvg-id": "rbk-tv (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://online-video.rbc.ru/online2/rbctv.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Red Line (480p)",
     "tvg-id": "red line (480p)",
     "group": "auto",
     "type": "direct",
     "source": "http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "REN TV (576p)",
-    "tvg-id": "ren tv (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_11/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Retro (1080p)",
-    "tvg-id": "retro (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Rodnoe Kino (1080p)",
-    "tvg-id": "rodnoe kino (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Rossiya 1 Vainah (576i)",
-    "tvg-id": "rossiya 1 vainah (576i)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8",
     "headers": {}
   },
   {
@@ -984,19 +784,11 @@
     "headers": {}
   },
   {
-    "name": "Rus (576p)",
-    "tvg-id": "rus (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_21/index.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Russia-1 (1080p)",
     "tvg-id": "russia-1 (1080p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8",
+    "source": "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
     "headers": {}
   },
   {
@@ -1076,15 +868,7 @@
     "tvg-id": "russia-24 (1080p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Russia-K (576p)",
-    "tvg-id": "russia-k (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_6/index.m3u8",
+    "source": "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8",
     "headers": {}
   },
   {
@@ -1117,14 +901,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "Ryzhiy (576i)",
-    "tvg-id": "ryzhiy (576i)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -1296,14 +1072,6 @@
     "headers": {}
   },
   {
-    "name": "SONGTV Russia",
-    "tvg-id": "songtv russia",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Soyuz (576p)",
     "tvg-id": "soyuz (576p)",
     "group": "auto",
@@ -1320,19 +1088,19 @@
     "headers": {}
   },
   {
-    "name": "Spas (576p)",
-    "tvg-id": "spas (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_12/index.m3u8",
-    "headers": {}
-  },
-  {
     "name": "Sportivnyy (1080p)",
     "tvg-id": "sportivnyy (1080p)",
     "group": "auto",
     "type": "direct",
     "source": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Star Cinema",
+    "tvg-id": "star cinema",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
     "headers": {}
   },
   {
@@ -1349,14 +1117,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "STS (576p)",
-    "tvg-id": "sts (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_13/index.m3u8",
     "headers": {}
   },
   {
@@ -1384,11 +1144,11 @@
     "headers": {}
   },
   {
-    "name": "T24 (1080p)",
-    "tvg-id": "t24 (1080p)",
+    "name": "T24 (576p)",
+    "tvg-id": "t24 (576p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8",
+    "source": "http://178.134.1.158:8081/t24/index.m3u8",
     "headers": {}
   },
   {
@@ -1408,11 +1168,11 @@
     "headers": {}
   },
   {
-    "name": "Telecafe (Russia) (1080p)",
-    "tvg-id": "telecafe (russia) (1080p)",
+    "name": "Telecafe (Russia) (720p)",
+    "tvg-id": "telecafe (russia) (720p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8",
+    "source": "https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8",
     "headers": {}
   },
   {
@@ -1437,22 +1197,6 @@
     "group": "auto",
     "type": "direct",
     "source": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "TNT (Russia) (576p)",
-    "tvg-id": "tnt (russia) (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_19/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "TNV-Planet (1080p)",
-    "tvg-id": "tnv-planet (1080p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8",
     "headers": {}
   },
   {
@@ -1488,14 +1232,6 @@
     "headers": {}
   },
   {
-    "name": "Trace Sport Stars Russia (720p)",
-    "tvg-id": "trace sport stars russia (720p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "TV 21 (576p)",
     "tvg-id": "tv 21 (576p)",
     "group": "auto",
@@ -1512,35 +1248,11 @@
     "headers": {}
   },
   {
-    "name": "TV Centr (576p)",
-    "tvg-id": "tv centr (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_10/index.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "TV Centr International (576p)",
-    "tvg-id": "tv centr international (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8",
-    "headers": {}
-  },
-  {
     "name": "TV PRO",
     "tvg-id": "tv pro",
     "group": "auto",
     "type": "direct",
     "source": "http://rtmp.tvpro-online.ru/hls/ch1.m3u8",
-    "headers": {}
-  },
-  {
-    "name": "TV-3 (576p)",
-    "tvg-id": "tv-3 (576p)",
-    "group": "auto",
-    "type": "direct",
-    "source": "http://31.148.5.241/kanal_15/index.m3u8",
     "headers": {}
   },
   {
@@ -1592,11 +1304,139 @@
     "headers": {}
   },
   {
-    "name": "V gostyakh u skazki (1080p)",
-    "tvg-id": "v gostyakh u skazki (1080p)",
+    "name": "Vesti FM (720p)",
+    "tvg-id": "vesti fm (720p)",
     "group": "auto",
     "type": "direct",
-    "source": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
+    "source": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Vitrina TV (720p)",
+    "tvg-id": "vitrina tv (720p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "VIVA Russia (1080p)",
+    "tvg-id": "viva russia (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Vkus (576p)",
+    "tvg-id": "vkus (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://178.134.1.158:8081/vkus/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Vmeste-RF (1080p)",
+    "tvg-id": "vmeste-rf (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Volga",
+    "tvg-id": "volga",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Volgograd 24 (1080p)",
+    "tvg-id": "volgograd 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Volleyball (1080p)",
+    "tvg-id": "volleyball (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Vostok 24 (1080p)",
+    "tvg-id": "vostok 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Vremya (720p)",
+    "tvg-id": "vremya (720p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "YaPervyy (1080p)",
+    "tvg-id": "yapervyy (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Yuvelirochka (576p)",
+    "tvg-id": "yuvelirochka (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Za! TV (576p)",
+    "tvg-id": "za! tv (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://streaming.televizor-24-tochka.ru/live/25.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Zagorodnaya Zhizn (576p)",
+    "tvg-id": "zagorodnaya zhizn (576p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://185.57.68.33/40/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Zapad 24 (1080p)",
+    "tvg-id": "zapad 24 (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Zvezda HD (1080p)",
+    "tvg-id": "zvezda hd (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
+    "headers": {}
+  },
+  {
+    "name": "Zvezda Plus HD (1080p)",
+    "tvg-id": "zvezda plus hd (1080p)",
+    "group": "auto",
+    "type": "direct",
+    "source": "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8",
     "headers": {}
   }
 ]
